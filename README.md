@@ -1,0 +1,3 @@
+# .github
+A community of AI researchers, builders, and deployers. With members in Paris, SF, NYC, Amsterdam, Berlin, London, Tokyo...
+
